@@ -1,0 +1,11 @@
+{
+  "CSPM Executive Dashboard": [
+    { "id": 1, "name": "demo widget 1", "text": "Sample text for widget 1" },
+    { "id": 2, "name": "demo widget 2", "text": "Sample text for widget 2" }
+  ],
+  "Cloud Dashboard": [
+    { "id": 3, "name": "demo Widget 1", "text": "Cloud details widget 1" },
+    { "id": 4, "name": "demo Widget 2", "text": "Cloud details widget 2" },
+    { "id": 5, "name": "demo Widget 3", "text": "Cloud details widget 3" }
+  ]
+}
